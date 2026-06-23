@@ -1,0 +1,14 @@
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\bin\Debug\net10.0\sum_of_two_no.exe
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\bin\Debug\net10.0\sum_of_two_no.deps.json
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\bin\Debug\net10.0\sum_of_two_no.runtimeconfig.json
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\bin\Debug\net10.0\sum_of_two_no.dll
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\bin\Debug\net10.0\sum_of_two_no.pdb
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\sum_of_two_no.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\sum_of_two_no.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\sum_of_two_no.AssemblyInfo.vb
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\sum_of_two_no.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\sum_of_two_no.dll
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\refint\sum_of_two_no.dll
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\sum_of_two_no.pdb
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\sum_of_two_no.genruntimeconfig.cache
+D:\Visual Studio 2026\sum_of_two_no\sum_of_two_no\obj\Debug\net10.0\ref\sum_of_two_no.dll

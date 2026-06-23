@@ -1,0 +1,16 @@
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\bin\Debug\net10.0-windows\box_area-q-2.exe
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\bin\Debug\net10.0-windows\box_area-q-2.deps.json
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\bin\Debug\net10.0-windows\box_area-q-2.runtimeconfig.json
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\bin\Debug\net10.0-windows\box_area-q-2.dll
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\bin\Debug\net10.0-windows\box_area-q-2.pdb
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area_q_2.Form1.resources
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area-q-2.vbproj.GenerateResource.cache
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area-q-2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area-q-2.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area-q-2.AssemblyInfo.vb
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area-q-2.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area-q-2.dll
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\refint\box_area-q-2.dll
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area-q-2.pdb
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\box_area-q-2.genruntimeconfig.cache
+D:\Visual Studio 2026\box_area-q-2\box_area-q-2\obj\Debug\net10.0-windows\ref\box_area-q-2.dll

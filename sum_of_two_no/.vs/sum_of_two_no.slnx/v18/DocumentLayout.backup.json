@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio 2026\\sum_of_two_no\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03BDEA15-8464-CAE1-CF4F-67D93C606D9B}|sum_of_two_no\\sum_of_two_no.vbproj|d:\\visual studio 2026\\sum_of_two_no\\sum_of_two_no\\program.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{03BDEA15-8464-CAE1-CF4F-67D93C606D9B}|sum_of_two_no\\sum_of_two_no.vbproj|solutionrelative:sum_of_two_no\\program.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.vb",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\sum_of_two_no\\sum_of_two_no\\Program.vb",
+              "RelativeDocumentMoniker": "sum_of_two_no\\Program.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\sum_of_two_no\\sum_of_two_no\\Program.vb",
+              "RelativeToolTip": "sum_of_two_no\\Program.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-11T16:58:36.344Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

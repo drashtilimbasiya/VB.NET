@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "facrorail_no_q-9/1.0.0": {
+        "runtime": {
+          "facrorail_no_q-9.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "facrorail_no_q-9/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

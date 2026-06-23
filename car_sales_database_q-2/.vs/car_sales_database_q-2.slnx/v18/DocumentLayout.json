@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio 2026\\car_sales_database_q-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E0EB6D-81AC-6D5B-ECEC-DCA93C5C1C8C}|car_sales_database_q-2\\car_sales_database_q-2.vbproj|d:\\visual studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B6E0EB6D-81AC-6D5B-ECEC-DCA93C5C1C8C}|car_sales_database_q-2\\car_sales_database_q-2.vbproj|solutionrelative:car_sales_database_q-2\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E0EB6D-81AC-6D5B-ECEC-DCA93C5C1C8C}|car_sales_database_q-2\\car_sales_database_q-2.vbproj|d:\\visual studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B6E0EB6D-81AC-6D5B-ECEC-DCA93C5C1C8C}|car_sales_database_q-2\\car_sales_database_q-2.vbproj|solutionrelative:car_sales_database_q-2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E0EB6D-81AC-6D5B-ECEC-DCA93C5C1C8C}|car_sales_database_q-2\\car_sales_database_q-2.vbproj|d:\\visual studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B6E0EB6D-81AC-6D5B-ECEC-DCA93C5C1C8C}|car_sales_database_q-2\\car_sales_database_q-2.vbproj|solutionrelative:car_sales_database_q-2\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6E0EB6D-81AC-6D5B-ECEC-DCA93C5C1C8C}|car_sales_database_q-2\\car_sales_database_q-2.vbproj|d:\\visual studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B6E0EB6D-81AC-6D5B-ECEC-DCA93C5C1C8C}|car_sales_database_q-2\\car_sales_database_q-2.vbproj|solutionrelative:car_sales_database_q-2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\Form2.vb",
+              "RelativeDocumentMoniker": "car_sales_database_q-2\\Form2.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\Form2.vb",
+              "RelativeToolTip": "car_sales_database_q-2\\Form2.vb",
+              "ViewState": "AgIAABgAAAAAAAAAAAAIwEwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-05T17:29:39.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\Form1.vb",
+              "RelativeDocumentMoniker": "car_sales_database_q-2\\Form1.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\Form1.vb",
+              "RelativeToolTip": "car_sales_database_q-2\\Form1.vb",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-05T17:28:54.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.vb [Design]",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\Form2.vb",
+              "RelativeDocumentMoniker": "car_sales_database_q-2\\Form2.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\Form2.vb [Design]",
+              "RelativeToolTip": "car_sales_database_q-2\\Form2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-05T17:26:09.343Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\Form1.vb",
+              "RelativeDocumentMoniker": "car_sales_database_q-2\\Form1.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\car_sales_database_q-2\\car_sales_database_q-2\\Form1.vb [Design]",
+              "RelativeToolTip": "car_sales_database_q-2\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-05T17:17:58.698Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

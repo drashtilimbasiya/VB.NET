@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "discount_amount-q-13/1.0.0": {
+        "runtime": {
+          "discount_amount-q-13.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "discount_amount-q-13/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

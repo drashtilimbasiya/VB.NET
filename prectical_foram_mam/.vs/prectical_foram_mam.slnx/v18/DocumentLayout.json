@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio 2026\\prectical_foram_mam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|d:\\visual studio 2026\\prectical_foram_mam\\prectical_foram_mam\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|solutionrelative:prectical_foram_mam\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|d:\\visual studio 2026\\prectical_foram_mam\\prectical_foram_mam\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|solutionrelative:prectical_foram_mam\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|d:\\visual studio 2026\\prectical_foram_mam\\prectical_foram_mam\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|solutionrelative:prectical_foram_mam\\applicationevents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|d:\\visual studio 2026\\prectical_foram_mam\\prectical_foram_mam\\prectical_foram_mam.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|solutionrelative:prectical_foram_mam\\prectical_foram_mam.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|d:\\visual studio 2026\\prectical_foram_mam\\prectical_foram_mam\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B59ED3B7-6551-AB3F-A79F-C3B5B827DBDA}|prectical_foram_mam\\prectical_foram_mam.vbproj|solutionrelative:prectical_foram_mam\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\Form1.resx",
+              "RelativeDocumentMoniker": "prectical_foram_mam\\Form1.resx",
+              "ToolTip": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\Form1.resx",
+              "RelativeToolTip": "prectical_foram_mam\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-02T13:01:36.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationEvents.vb",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\ApplicationEvents.vb",
+              "RelativeDocumentMoniker": "prectical_foram_mam\\ApplicationEvents.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\ApplicationEvents.vb",
+              "RelativeToolTip": "prectical_foram_mam\\ApplicationEvents.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-02T13:01:29.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "prectical_foram_mam",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\prectical_foram_mam.vbproj",
+              "RelativeDocumentMoniker": "prectical_foram_mam\\prectical_foram_mam.vbproj",
+              "ToolTip": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\prectical_foram_mam.vbproj",
+              "RelativeToolTip": "prectical_foram_mam\\prectical_foram_mam.vbproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2026-02-02T13:01:17.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "prectical_foram_mam\\Form1.Designer.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\Form1.Designer.vb",
+              "RelativeToolTip": "prectical_foram_mam\\Form1.Designer.vb",
+              "ViewState": "AgIAABUBAAAAAAAAAAAmwB8BAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-02T12:51:00.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\Form1.vb",
+              "RelativeDocumentMoniker": "prectical_foram_mam\\Form1.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\prectical_foram_mam\\prectical_foram_mam\\Form1.vb",
+              "RelativeToolTip": "prectical_foram_mam\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-09T11:59:16.588Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

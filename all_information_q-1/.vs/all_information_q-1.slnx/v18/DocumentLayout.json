@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio 2026\\all_information_q-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{485AF7F5-3FE7-9A44-E778-25DD86ED1548}|all_information_q-1\\all_information_q-1.vbproj|d:\\visual studio 2026\\all_information_q-1\\all_information_q-1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{485AF7F5-3FE7-9A44-E778-25DD86ED1548}|all_information_q-1\\all_information_q-1.vbproj|solutionrelative:all_information_q-1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{485AF7F5-3FE7-9A44-E778-25DD86ED1548}|all_information_q-1\\all_information_q-1.vbproj|d:\\visual studio 2026\\all_information_q-1\\all_information_q-1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{485AF7F5-3FE7-9A44-E778-25DD86ED1548}|all_information_q-1\\all_information_q-1.vbproj|solutionrelative:all_information_q-1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\all_information_q-1\\all_information_q-1\\Form1.vb",
+              "RelativeDocumentMoniker": "all_information_q-1\\Form1.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\all_information_q-1\\all_information_q-1\\Form1.vb",
+              "RelativeToolTip": "all_information_q-1\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-12T14:46:45.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "D:\\Visual Studio 2026\\all_information_q-1\\all_information_q-1\\Form1.vb",
+              "RelativeDocumentMoniker": "all_information_q-1\\Form1.vb",
+              "ToolTip": "D:\\Visual Studio 2026\\all_information_q-1\\all_information_q-1\\Form1.vb [Design]",
+              "RelativeToolTip": "all_information_q-1\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-02-12T14:40:38.653Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

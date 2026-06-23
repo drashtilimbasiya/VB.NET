@@ -1,0 +1,17 @@
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.Form1.resources
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.vbproj.GenerateResource.cache
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.AssemblyInfo.vb
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\bin\Debug\net10.0-windows\prectical_foram_mam.exe
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\bin\Debug\net10.0-windows\prectical_foram_mam.deps.json
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\bin\Debug\net10.0-windows\prectical_foram_mam.runtimeconfig.json
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\bin\Debug\net10.0-windows\prectical_foram_mam.dll
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\bin\Debug\net10.0-windows\prectical_foram_mam.pdb
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.dll
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\refint\prectical_foram_mam.dll
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.pdb
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.genruntimeconfig.cache
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\ref\prectical_foram_mam.dll
+D:\Visual Studio 2026\prectical_foram_mam\prectical_foram_mam\obj\Debug\net10.0-windows\prectical_foram_mam.Resources.resources

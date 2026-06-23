@@ -1,0 +1,14 @@
+D:\Visual Studio 2026\name_print\name_print\bin\Debug\net10.0\name_print.exe
+D:\Visual Studio 2026\name_print\name_print\bin\Debug\net10.0\name_print.deps.json
+D:\Visual Studio 2026\name_print\name_print\bin\Debug\net10.0\name_print.runtimeconfig.json
+D:\Visual Studio 2026\name_print\name_print\bin\Debug\net10.0\name_print.dll
+D:\Visual Studio 2026\name_print\name_print\bin\Debug\net10.0\name_print.pdb
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\name_print.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\name_print.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\name_print.AssemblyInfo.vb
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\name_print.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\name_print.dll
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\refint\name_print.dll
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\name_print.pdb
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\name_print.genruntimeconfig.cache
+D:\Visual Studio 2026\name_print\name_print\obj\Debug\net10.0\ref\name_print.dll

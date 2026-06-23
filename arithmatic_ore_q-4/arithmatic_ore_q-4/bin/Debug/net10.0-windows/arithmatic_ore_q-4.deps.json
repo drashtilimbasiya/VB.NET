@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "arithmatic_ore_q-4/1.0.0": {
+        "runtime": {
+          "arithmatic_ore_q-4.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "arithmatic_ore_q-4/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

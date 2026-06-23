@@ -1,0 +1,16 @@
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\bin\Debug\net10.0-windows\even_odd-q-3.exe
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\bin\Debug\net10.0-windows\even_odd-q-3.deps.json
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\bin\Debug\net10.0-windows\even_odd-q-3.runtimeconfig.json
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\bin\Debug\net10.0-windows\even_odd-q-3.dll
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\bin\Debug\net10.0-windows\even_odd-q-3.pdb
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd_q_3.Form1.resources
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd-q-3.vbproj.GenerateResource.cache
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd-q-3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd-q-3.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd-q-3.AssemblyInfo.vb
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd-q-3.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd-q-3.dll
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\refint\even_odd-q-3.dll
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd-q-3.pdb
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\even_odd-q-3.genruntimeconfig.cache
+D:\Visual Studio 2026\even_odd-q-3\even_odd-q-3\obj\Debug\net10.0-windows\ref\even_odd-q-3.dll

@@ -1,0 +1,16 @@
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\bin\Debug\net10.0-windows\movie_listbox-q-7.exe
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\bin\Debug\net10.0-windows\movie_listbox-q-7.deps.json
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\bin\Debug\net10.0-windows\movie_listbox-q-7.runtimeconfig.json
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\bin\Debug\net10.0-windows\movie_listbox-q-7.dll
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\bin\Debug\net10.0-windows\movie_listbox-q-7.pdb
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox_q_7.Form1.resources
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox-q-7.vbproj.GenerateResource.cache
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox-q-7.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox-q-7.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox-q-7.AssemblyInfo.vb
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox-q-7.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox-q-7.dll
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\refint\movie_listbox-q-7.dll
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox-q-7.pdb
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\movie_listbox-q-7.genruntimeconfig.cache
+D:\Visual Studio 2026\movie_listbox-q-7\movie_listbox-q-7\obj\Debug\net10.0-windows\ref\movie_listbox-q-7.dll

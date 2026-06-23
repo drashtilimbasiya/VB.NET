@@ -1,0 +1,14 @@
+D:\Visual Studio 2026\factorail_no\factorail_no\bin\Debug\net10.0\factorail_no.exe
+D:\Visual Studio 2026\factorail_no\factorail_no\bin\Debug\net10.0\factorail_no.deps.json
+D:\Visual Studio 2026\factorail_no\factorail_no\bin\Debug\net10.0\factorail_no.runtimeconfig.json
+D:\Visual Studio 2026\factorail_no\factorail_no\bin\Debug\net10.0\factorail_no.dll
+D:\Visual Studio 2026\factorail_no\factorail_no\bin\Debug\net10.0\factorail_no.pdb
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\factorail_no.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\factorail_no.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\factorail_no.AssemblyInfo.vb
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\factorail_no.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\factorail_no.dll
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\refint\factorail_no.dll
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\factorail_no.pdb
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\factorail_no.genruntimeconfig.cache
+D:\Visual Studio 2026\factorail_no\factorail_no\obj\Debug\net10.0\ref\factorail_no.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "movie_listbox-q-7/1.0.0": {
+        "runtime": {
+          "movie_listbox-q-7.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "movie_listbox-q-7/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\bin\Debug\net10.0-windows\prime_no_q-8.exe
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\bin\Debug\net10.0-windows\prime_no_q-8.deps.json
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\bin\Debug\net10.0-windows\prime_no_q-8.runtimeconfig.json
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\bin\Debug\net10.0-windows\prime_no_q-8.dll
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\bin\Debug\net10.0-windows\prime_no_q-8.pdb
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q_8.Form1.resources
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q-8.vbproj.GenerateResource.cache
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q-8.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q-8.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q-8.AssemblyInfo.vb
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q-8.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q-8.dll
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\refint\prime_no_q-8.dll
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q-8.pdb
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\prime_no_q-8.genruntimeconfig.cache
+D:\Visual Studio 2026\prime_no_q-8\prime_no_q-8\obj\Debug\net10.0-windows\ref\prime_no_q-8.dll

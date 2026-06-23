@@ -1,0 +1,16 @@
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\bin\Debug\net10.0-windows\larjest_noq-5.exe
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\bin\Debug\net10.0-windows\larjest_noq-5.deps.json
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\bin\Debug\net10.0-windows\larjest_noq-5.runtimeconfig.json
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\bin\Debug\net10.0-windows\larjest_noq-5.dll
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\bin\Debug\net10.0-windows\larjest_noq-5.pdb
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq_5.Form1.resources
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq-5.vbproj.GenerateResource.cache
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq-5.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq-5.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq-5.AssemblyInfo.vb
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq-5.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq-5.dll
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\refint\larjest_noq-5.dll
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq-5.pdb
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\larjest_noq-5.genruntimeconfig.cache
+D:\Visual Studio 2026\larjest_noq-5\larjest_noq-5\obj\Debug\net10.0-windows\ref\larjest_noq-5.dll

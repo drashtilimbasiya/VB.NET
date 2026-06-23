@@ -1,0 +1,14 @@
+D:\Visual Studio 2026\string_uses\string_uses\bin\Debug\net10.0\string_uses.exe
+D:\Visual Studio 2026\string_uses\string_uses\bin\Debug\net10.0\string_uses.deps.json
+D:\Visual Studio 2026\string_uses\string_uses\bin\Debug\net10.0\string_uses.runtimeconfig.json
+D:\Visual Studio 2026\string_uses\string_uses\bin\Debug\net10.0\string_uses.dll
+D:\Visual Studio 2026\string_uses\string_uses\bin\Debug\net10.0\string_uses.pdb
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\string_uses.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\string_uses.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\string_uses.AssemblyInfo.vb
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\string_uses.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\string_uses.dll
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\refint\string_uses.dll
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\string_uses.pdb
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\string_uses.genruntimeconfig.cache
+D:\Visual Studio 2026\string_uses\string_uses\obj\Debug\net10.0\ref\string_uses.dll

@@ -1,0 +1,14 @@
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\bin\Debug\net10.0\pattern_a_ab_abc.exe
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\bin\Debug\net10.0\pattern_a_ab_abc.deps.json
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\bin\Debug\net10.0\pattern_a_ab_abc.runtimeconfig.json
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\bin\Debug\net10.0\pattern_a_ab_abc.dll
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\bin\Debug\net10.0\pattern_a_ab_abc.pdb
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\pattern_a_ab_abc.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\pattern_a_ab_abc.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\pattern_a_ab_abc.AssemblyInfo.vb
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\pattern_a_ab_abc.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\pattern_a_ab_abc.dll
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\refint\pattern_a_ab_abc.dll
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\pattern_a_ab_abc.pdb
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\pattern_a_ab_abc.genruntimeconfig.cache
+D:\Visual Studio 2026\pattern_a_ab_abc\pattern_a_ab_abc\obj\Debug\net10.0\ref\pattern_a_ab_abc.dll

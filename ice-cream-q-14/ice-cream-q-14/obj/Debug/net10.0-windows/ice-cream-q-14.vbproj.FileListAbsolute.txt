@@ -1,0 +1,16 @@
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\bin\Debug\net10.0-windows\ice-cream-q-14.exe
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\bin\Debug\net10.0-windows\ice-cream-q-14.deps.json
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\bin\Debug\net10.0-windows\ice-cream-q-14.runtimeconfig.json
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\bin\Debug\net10.0-windows\ice-cream-q-14.dll
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\bin\Debug\net10.0-windows\ice-cream-q-14.pdb
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice_cream_q_14.Form1.resources
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice-cream-q-14.vbproj.GenerateResource.cache
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice-cream-q-14.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice-cream-q-14.AssemblyInfoInputs.cache
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice-cream-q-14.AssemblyInfo.vb
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice-cream-q-14.vbproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice-cream-q-14.dll
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\refint\ice-cream-q-14.dll
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice-cream-q-14.pdb
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ice-cream-q-14.genruntimeconfig.cache
+D:\Visual Studio 2026\ice-cream-q-14\ice-cream-q-14\obj\Debug\net10.0-windows\ref\ice-cream-q-14.dll
